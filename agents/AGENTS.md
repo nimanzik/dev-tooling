@@ -8,6 +8,11 @@
   `uv run ty check`. Otherwise use `uvx` instead of `uv run`.
 - **Testing**: `uv run pytest tests -v --tb=short`
 
+## File edits
+
+- Use the `read`, `edit`, and `write` tools for project files instead of
+  `bash` (`cat << 'EOF'`, redirects, `tee`, `sed -i`, or inline scripts).
+
 ## Dependencies
 
 - Ask the user before adding any dependency; the user adds it to the project.
