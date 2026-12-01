@@ -21,7 +21,10 @@
 - Write words in full; abbreviate only when the full name would be
   ridiculously long.
 
-## Logs and error messages
+## Log and exception messages
+
+These rules cover log lines and exception text, not user-facing response
+text such as API error messages, which a spec may fix word for word.
 
 - Raise specific or custom exception subclasses instead of bare `Exception`.
 - Begin messages with a capital letter, no ending period.
